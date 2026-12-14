@@ -23,17 +23,6 @@ $$\rho c_p \frac{\partial T}{\partial t} = \nabla \cdot (k \nabla T) + \dot{q}_{
 | Density ($\rho$) | 2100 | 7850 | kg/m³ |
 | Specific Heat ($c_p$) | 950 | 500 | J/(kg·K) |
 
-## Results
-
-![Cell Temperature Contour](results/cell_temp_contour.png)
-
-* **Radial Gradient:** Under 2C charging ($I = 50\text{ A}$) and moderate convective cooling ($h = 25\text{ W/m}^2\text{K}$), heat accumulates in the low-conductivity core faster than it conducts radially outward.
-* **Cooling Sensitivity:** Increasing external convection ($h$) lowers outer shell temperature rapidly, but internal core temperature remains limited by radial conduction through the jellyroll.
-
-## How to Run
-1. Open MATLAB (requires **Partial Differential Equation Toolbox**).
-2. Run `src/cell_pde_thermal.m` to generate the mesh, solve the transient thermal field over 30 minutes, and plot the temperature contour via `pdeplot`.
-
 ## Future Improvements
 * Couple temperature-dependent internal resistance $R_{\text{int}}(T)$ and state-of-charge (SOC) profiles.
 * Extend to 2D axisymmetric (`r, z`) geometry to capture axial heat rejection through cell tabs and base cooling plates.
