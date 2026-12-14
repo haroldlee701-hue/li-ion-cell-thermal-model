@@ -24,7 +24,6 @@ $$\rho c_p \frac{\partial T}{\partial t} = \nabla \cdot (k \nabla T) + \dot{q}_{
 | Specific Heat ($c_p$) | 950 | 500 | J/(kg·K) |
 
 ## Results
-*(Upload your exported `pdeplot` figure to a `results/` folder and link it below)*
 
 ![Cell Temperature Contour](results/cell_temp_contour.png)
 
