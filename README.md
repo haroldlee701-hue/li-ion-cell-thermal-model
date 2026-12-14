@@ -6,7 +6,7 @@ Scaling cylindrical lithium-ion cells to larger diameters (such as 46 mm formats
 This project uses MATLAB's **Partial Differential Equation (PDE) Toolbox** (`femodel`) to solve the 2D transient heat conduction equation across a cylindrical cell cross-section, quantifying core temperature rise and radial thermal gradients under varying C-rates and surface cooling conditions.
 
 ## Governing Physics & Assumptions
-The simulation solves the 2D transient heat equation over space and time:
+This simulation solves the 2D transient heat equation over space and time:
 
 $$\rho c_p \frac{\partial T}{\partial t} = \nabla \cdot (k \nabla T) + \dot{q}_{\text{vol}}$$
 
